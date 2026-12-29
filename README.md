@@ -84,13 +84,6 @@ void loop() {
 - **How to test:** Click **Start Simulation**, click the **MQ-2 sensor**, and drag the slider above **363 ppm** to trigger the LED and buzzer.
 
 ---
-
-## Project Demo
-- **Hardware Prototype:** Add your breadboard photos and incense-stick (agarbatti) test video in the `images/` or `demo/` folder and link them here.
-- **Simulation Recording:** Add your Wokwi screen recording video here.
-
----
-
 ## Future Scope
 - Send real-time mobile alerts using **ESP32-C3 Wi-Fi** (Telegram Bot / Blynk).
 - Build a web dashboard using HTML/CSS to display live gas status (`Safe` / `Danger`).
