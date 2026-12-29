@@ -79,6 +79,7 @@ void loop() {
 ```
 
 ---
+
 ## Live Wokwi Simulation
 - **Try it live:** [Run Gas Detector Simulation on Wokwi](https://wokwi.com/projects/484464566597206017)
 - **How to test:** Click **Start Simulation**, click the **MQ-2 sensor**, and drag the slider above **363 ppm** to trigger the LED and buzzer.
@@ -86,8 +87,8 @@ void loop() {
 ---
 
 ## Project Demo
-- **Hardware Prototype (Agarbatti Test):** https://drive.google.com/file/d/1Zratw_O0SXFullB-25_jIUwgFQMJ-56q/view?usp=drive_link
-- **Wokwi Simulation Recording:** https://drive.google.com/file/d/1sbbNSwDKkX8k5jKttmy1wBhCY1uACVkT/view?usp=drive_link
+- **Hardware Prototype (Agarbatti Test):** [Watch Hardware Demo Video](https://drive.google.com/...)
+- **Wokwi Simulation Recording:** [Watch Simulation Demo Video](https://drive.google.com/...)
 
  ---
   
